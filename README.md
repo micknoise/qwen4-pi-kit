@@ -131,3 +131,7 @@ sudo rm -f /Library/LaunchDaemons/local.iogpu-wired-limit.plist      # only if y
 - [oMLX](https://github.com/jundot/omlx) by jundot
 - [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) by Qwen. The 4-bit build is [evsinlb/Qwen4-35B-A3B-oQ4e-fp16-mtp](https://huggingface.co/evsinlb/Qwen4-35B-A3B-oQ4e-fp16-mtp), pinned to the tested revision
 - [pi](https://github.com/earendil-works/pi) by Earendil Works
+
+## Licence
+
+The kit's own files are under the [MIT licence](LICENSE). oMLX, the model and pi are downloaded from their makers and keep their own licences.
